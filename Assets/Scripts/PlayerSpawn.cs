@@ -13,14 +13,14 @@ public class PlayerSpawn : MonoBehaviour
                 // CRITICAL: Disable the CharacterController before moving
                 controller.enabled = false;
                 transform.position = GameManager.Instance.lastSpawnPos;
-                transform.rotation = Quaternion.Euler(GameManager.Instance.lastSpawnRot);
+                transform.rotation = GameManager.Instance.lastSpawnRot;
                 controller.enabled = true;
             }
             else
             {
                 // Fallback if no CharacterController
                 transform.position = GameManager.Instance.lastSpawnPos;
-                transform.rotation = Quaternion.Euler(GameManager.Instance.lastSpawnRot);
+                transform.rotation = GameManager.Instance.lastSpawnRot;
             }
         }
     }

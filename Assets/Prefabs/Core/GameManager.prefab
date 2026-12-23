@@ -44,6 +44,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7a3f3302bda650a408a03d558a0d134c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  doorDatabase: {fileID: 11400000, guid: 612bcf6175ebbfe48a75cc07a95e3f78, type: 2}
   spawnInitialized: 0
   lastSpawnPos: {x: 0, y: 0, z: 0}
   lastSpawnRot: {x: 0, y: 0, z: 0}
+  collectedGems: []
+  unlockedDoors: []

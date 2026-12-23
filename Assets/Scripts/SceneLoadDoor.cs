@@ -1,36 +1,32 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEditor;
 
 public class SceneLoadDoor : MonoBehaviour, IInteractable
 {
-    public Vector3 targetPosition;
-    public Vector3 targetRotation;
+    public string doorID;
+    public string targetDoorID;
 
-    [HideInInspector]
-    public string targetScene;
+    public DoorDatabase doorDatabase;
+
+    GameManager gameManager;
 
     private bool hasInteractedWith = false;
 
     public string interactText;
 
+    private string targetScene;
+
 #if UNITY_EDITOR
 
-    // the scene in asset
-    public UnityEditor.SceneAsset targetSceneAsset;
-
-    // whenever you modify the scene in the project, this sets the new name in the
-    // targetScene variable automatically.
-    private void OnValidate()
+    [ContextMenu("Sync To Door Database")]
+    private void SyncToDatabase()
     {
-        targetScene = "";
-        if (targetSceneAsset != null)
-        {
-            targetScene = targetSceneAsset.name;
-        }
+        AddDoorData();
     }
-
 #endif
+
 
     public void Interact()
     {
@@ -41,7 +37,6 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable
             AudioManager.Instance.PlayImmediate("Open Door");
             SceneFader.Instance.TransitionToScene(targetScene);
         }
-
     }
 
     public string GetInteractText()
@@ -51,12 +46,20 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable
 
     private void SetPlayerSpawnTarget()
     {
-        GameManager gameManager = GameManager.Instance;
+        gameManager = GameManager.Instance;
         gameManager.spawnInitialized = true;
+        DoorData targetDoor = doorDatabase.GetDoor(targetDoorID);
+        Quaternion targetRotation = targetDoor.rotation * Quaternion.Euler(0f, 180f, 0f);
+        Vector3 targetPosition = targetDoor.position + (targetRotation * Vector3.forward) + Vector3.up;
+        targetScene = targetDoor.sceneName;
         gameManager.lastSpawnPos = targetPosition;
         gameManager.lastSpawnRot = targetRotation;
-        Debug.Log(targetRotation);
-        Debug.Log(gameManager.lastSpawnRot);
+    }
+
+    private void AddDoorData()
+    {
+        doorDatabase.AddDoor(doorID, gameObject.scene.name, transform.position, transform.rotation);
+        EditorUtility.SetDirty(doorDatabase);
     }
 
 }

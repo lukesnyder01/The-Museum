@@ -46790,7 +46790,7 @@ Transform:
   m_GameObject: {fileID: 950572973}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 6.877139, y: 6, z: 12.00524}
+  m_LocalPosition: {x: 6.877141, y: 6, z: 12.005244}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -66122,12 +66122,20 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1119964734}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: doorID
+      value: entryhall>courtyard
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetScene
       value: Courtyard
       objectReference: {fileID: 0}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: interactText
       value: Enter courtyard
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: targetDoorID
+      value: courtyard>entryhall
       objectReference: {fileID: 0}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetPosition.x

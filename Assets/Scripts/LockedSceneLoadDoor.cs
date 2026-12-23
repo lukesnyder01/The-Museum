@@ -7,7 +7,7 @@ public class LockedSceneLoadDoor : MonoBehaviour, IInteractable, IUnlockable
     public bool locked = true;
 
     public Vector3 targetPosition;
-    public Vector3 targetRotation;
+    public Quaternion targetRotation;
 
     [HideInInspector]
     public string targetScene;

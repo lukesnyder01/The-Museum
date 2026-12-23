@@ -5,9 +5,11 @@ using TMPro;
 
 public class GameManager : MonoBehaviour
 {
+    public DoorDatabase doorDatabase;
+
     public bool spawnInitialized;
     public Vector3 lastSpawnPos;
-    public Vector3 lastSpawnRot;
+    public Quaternion lastSpawnRot;
 
     public List<Vector3> collectedGems = new List<Vector3>();
     public List<Vector3> unlockedDoors = new List<Vector3>();
