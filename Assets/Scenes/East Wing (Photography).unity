@@ -7019,8 +7019,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2052917015}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: doorID
+      value: eastwing>entryhall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: interactText
-      value: Return to Main Hall
+      value: Return to Entry Hall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: targetDoorID
+      value: entryhall>eastwing
       objectReference: {fileID: 0}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetPosition.x

@@ -2024,6 +2024,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1264074603}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: doorID
+      value: ambergallery>entryhall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: targetDoorID
+      value: entryhall>ambergallery
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetPosition.x
       value: -41.68043
       objectReference: {fileID: 0}

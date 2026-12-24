@@ -3,19 +3,17 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEditor;
 
-public class SceneLoadDoor : MonoBehaviour, IInteractable
+public class SceneLoadDoor : MonoBehaviour, IInteractable, IUnlockable
 {
     public string doorID;
     public string targetDoorID;
-
     public DoorDatabase doorDatabase;
-
-    GameManager gameManager;
+    public bool locked = false;
+    public string interactText;
+    public string lockedInteractText = "Locked";
 
     private bool hasInteractedWith = false;
-
-    public string interactText;
-
+    private GameManager gameManager;
     private string targetScene;
 
 #if UNITY_EDITOR
@@ -30,7 +28,11 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        if (!hasInteractedWith)
+        if (locked)
+        {
+            AudioManager.Instance.PlayImmediate("Door Handle Jiggle");
+        }
+        else if (!hasInteractedWith)
         {
             hasInteractedWith = true;
             SetPlayerSpawnTarget();
@@ -41,7 +43,10 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable
 
     public string GetInteractText()
     {
-        return interactText;
+        if (locked)
+            return lockedInteractText;
+        else
+            return interactText;
     }
 
     private void SetPlayerSpawnTarget()
@@ -60,6 +65,11 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable
     {
         doorDatabase.AddDoor(doorID, gameObject.scene.name, transform.position, transform.rotation);
         EditorUtility.SetDirty(doorDatabase);
+    }
+
+    public void Unlock()
+    {
+        locked = false;
     }
 
 }

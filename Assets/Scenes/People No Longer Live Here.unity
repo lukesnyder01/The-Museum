@@ -42642,8 +42642,20 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 310785033}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: doorID
+      value: peoplenolonger>courtyard
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetScene
       value: Courtyard
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: interactText
+      value: Return to Courtyard
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: targetDoorID
+      value: courtyard>peoplenolonger
       objectReference: {fileID: 0}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetPosition.x
@@ -71203,6 +71215,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 306247151481150079, guid: aa7bdac8f02ea8d46a3d818374d83df9, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: d24c5f2338cd32e4990845c87b89eaf2, type: 3}
+    - target: {fileID: 306247151481150079, guid: aa7bdac8f02ea8d46a3d818374d83df9, type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: d24c5f2338cd32e4990845c87b89eaf2, type: 3}
     - target: {fileID: 2504840365662170085, guid: aa7bdac8f02ea8d46a3d818374d83df9, type: 3}
       propertyPath: m_Name
       value: Player

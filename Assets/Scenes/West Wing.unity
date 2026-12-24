@@ -10660,8 +10660,16 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2052917015}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: doorID
+      value: westwing>entryhall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: interactText
       value: Return to Main Hall
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: targetDoorID
+      value: entryhall>westwing
       objectReference: {fileID: 0}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetPosition.x
@@ -45657,8 +45665,20 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 74249611}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: doorID
+      value: westwing>backrooms
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetScene
       value: Backrooms
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: interactText
+      value: Noclip
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
+      propertyPath: targetDoorID
+      value: backrooms>westwing
       objectReference: {fileID: 0}
     - target: {fileID: 7701203625048726762, guid: 93276b55dc0a56445ac51f6fdef77ded, type: 3}
       propertyPath: targetPosition.z
