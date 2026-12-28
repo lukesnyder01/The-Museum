@@ -77,3 +77,11 @@ MonoBehaviour:
     sceneName: Glass Sea
     position: {x: -0.031590223, y: -0.09575021, z: 0.014}
     rotation: {x: 0, y: 0, z: 0, w: 1}
+  - doorId: nightland>courtyard
+    sceneName: Night Land
+    position: {x: 15.064375, y: 0.00001859665, z: -22.473572}
+    rotation: {x: -0, y: 1, z: -0, w: 0.00000058114523}
+  - doorId: courtyard>nightland
+    sceneName: Courtyard
+    position: {x: -21.777, y: -0.00000047683716, z: 24.792}
+    rotation: {x: -0, y: 0.7933532, z: -0, w: 0.6087617}

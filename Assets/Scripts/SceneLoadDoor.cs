@@ -23,6 +23,13 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable, IUnlockable
     {
         AddDoorData();
     }
+
+    private void AddDoorData()
+    {
+        doorDatabase.AddDoor(doorID, gameObject.scene.name, transform.position, transform.rotation);
+        EditorUtility.SetDirty(doorDatabase);
+    }
+
 #endif
 
 
@@ -61,11 +68,7 @@ public class SceneLoadDoor : MonoBehaviour, IInteractable, IUnlockable
         gameManager.lastSpawnRot = targetRotation;
     }
 
-    private void AddDoorData()
-    {
-        doorDatabase.AddDoor(doorID, gameObject.scene.name, transform.position, transform.rotation);
-        EditorUtility.SetDirty(doorDatabase);
-    }
+
 
     public void Unlock()
     {

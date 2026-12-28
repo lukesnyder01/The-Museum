@@ -32,5 +32,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Backrooms.unity
     guid: 0c27357fd9334b6438f0f3cd8f328e55
+  - enabled: 1
+    path: Assets/Scenes/Night Land.unity
+    guid: aa93406f68d320a4d994f95575bde7c8
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
