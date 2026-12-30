@@ -47,6 +47,9 @@ MonoBehaviour:
   doorDatabase: {fileID: 11400000, guid: 612bcf6175ebbfe48a75cc07a95e3f78, type: 2}
   spawnInitialized: 0
   lastSpawnPos: {x: 0, y: 0, z: 0}
-  lastSpawnRot: {x: 0, y: 0, z: 0}
+  lastSpawnRot: {x: 0, y: 0, z: 0, w: 0}
   collectedGems: []
   unlockedDoors: []
+  flashlightPrefab: {fileID: 4114999380809019809, guid: b310ca7f27ba39e42b14311c4ae3b2ee, type: 3}
+  hasFlashlight: 0
+  flashlightOn: 0

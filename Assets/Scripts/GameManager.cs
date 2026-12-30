@@ -1,5 +1,5 @@
 using UnityEngine;
-using System.Collections;
+using UnityEngine.SceneManagement;
 using System.Collections.Generic;
 using TMPro;
 
@@ -13,6 +13,10 @@ public class GameManager : MonoBehaviour
 
     public List<Vector3> collectedGems = new List<Vector3>();
     public List<Vector3> unlockedDoors = new List<Vector3>();
+
+    public Flashlight flashlightPrefab;
+    public bool hasFlashlight;
+    public bool flashlightOn;
 
     public static GameManager Instance { get; private set; }
 
@@ -39,6 +43,20 @@ public class GameManager : MonoBehaviour
     private void Initialize()
     {
         spawnInitialized = false;
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (!hasFlashlight || mode != LoadSceneMode.Single) return;
+
+        foreach (Flashlight old in FindObjectsByType<Flashlight>(FindObjectsSortMode.None))
+        {
+            Destroy(old.gameObject);
+        }
+
+        Flashlight flashlight = Instantiate(flashlightPrefab);
+        flashlight.CollectFlashlight();
+        flashlight.lightSource.SetActive(flashlightOn);
+    }
 }
