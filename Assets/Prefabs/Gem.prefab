@@ -90,6 +90,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4130366d2eb47949a6cb6da8510121a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  name: Gem
+  uuid: 0
   particleEffect: {fileID: 563180362952070298, guid: 78c4bc484894d964694b486ced2890b4, type: 3}
 --- !u!1 &6077880703000585853
 GameObject:

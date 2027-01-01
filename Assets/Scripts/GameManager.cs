@@ -14,6 +14,8 @@ public class GameManager : MonoBehaviour
     public List<Vector3> collectedGems = new List<Vector3>();
     public List<Vector3> unlockedDoors = new List<Vector3>();
 
+    public Dictionary<int, string> collectedItems = new Dictionary<int, string>();
+
     public Flashlight flashlightPrefab;
     public bool hasFlashlight;
     public bool flashlightOn;
@@ -32,13 +34,12 @@ public class GameManager : MonoBehaviour
     }
 
 
-    public void CollectGem(Vector3 gemPos)
+    public void CollectItem(int uuid, string name)
     {
-        collectedGems.Add(gemPos);
+        collectedItems.Add(uuid, name);
         AudioManager.Instance.PlayImmediate("Crystal Chime");
         PersistentCanvas.Instance.gemsCollectedText.text = collectedGems.Count.ToString();
     }
-
 
     private void Initialize()
     {
